@@ -9,9 +9,9 @@ Wednesday’s 4-2 loss to the Washington Nationals was cruel for the already-lim
 The Mets did not score until the ninth inning,........"</p>
 
 <p>We created an object article and included the data in the object</p>
-<p>Code:
+<Code:
 import re
-result=re.findall(r"""“(.*?)”""", Article)</p>
+result=re.findall(r"""“(.*?)”""", Article)>
 <p>Explanation: Importing the regular expressions. Import re. In order to identify strings with double quotations</p>
 <p>Code:
 dct = {i:len(i) for i in result}
