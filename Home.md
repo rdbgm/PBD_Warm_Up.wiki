@@ -10,8 +10,9 @@ The Mets did not score until the ninth inning,........"</p>
 <p>We created an object 'Article' and stored the given by data in the object</p>
 
 ### Code:
-import re
-result=re.findall(r"""“(.*?)”""", Article)
+`import re
+result=re.findall(r"""“(.*?)”""", Article)`
+<p>
 ### Explanation: 
 <p>Importing the regular expressions. Import re. In order to identify strings with double quotations</p>
 <p>
