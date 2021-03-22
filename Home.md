@@ -117,9 +117,9 @@ The index 6 refers to the bernie sanders from the link http://www.nytimes.com/20
 ***
 ![](https://github.com/rdbgm/PBD_Warm_Up/blob/cc72c0a96d2d2065142ccc953f67f2f68edd0e6b/Screenshots_Method-1/Screenshot%20(244).png)
 ***
+![](https://github.com/rdbgm/PBD_Warm_Up/blob/be8825e0b23ebea776eff68af82d9f3ff17e5f53/Screenshots_Method-1/Screenshot.jpeg)
 
-
-
+***
 
 # Method 2: When the given data is not in appropriate condition.
 
