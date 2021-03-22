@@ -199,7 +199,7 @@ The index 6 refers to the bernie sanders from the link http://www.nytimes.com/20
 `result2`</p>
 
 **Explanation:**
-<p>Max string is a combination of 2 or 3 articles it is unable to pick the max string from the dictionary. So, here it is ending up with ambiguous output. This is having improper close and open 
+<p>Here, Largest string is a combination of 2 or 3 articles. Therefore, it is unable to pick this largest string from the list where it is ending up with ambiguity and giving output as empty list.This is because of improper close and open of double quotations.
 
 **Output:**
-<p>[]</p>
+<p>`[]`</p>
