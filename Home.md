@@ -75,8 +75,8 @@ The Mets did not score until the ninth inning,........"</p>
 **Output:**
 <p>Date Posted 2016/06/30</p>
 
-`m = re.match(r'(\w.+-\w+)',result2[0])`</p>
-`print(m.group(1))`</p>
+<p>`m = re.match(r'(\w.+-\w+)',result2[0])`</p>
+<p>`print(m.group(1))`</p>
 
 **Explanation**
 
@@ -85,10 +85,10 @@ The Mets did not score until the ninth inning,........"</p>
 **Output:**
 <p>http://www.nytimes.com/2016/06/30/us/politics/bernie-sanders</p>
 
-`from urllib.parse import urlparse`</p>
-`url = m.group(1)`</p>
-`p = urlparse(url)`</p>
-`print(p.path.split('/')[6]`</p>
+<p>`from urllib.parse import urlparse`</p>
+<p>`url = m.group(1)`</p>
+<p>`p = urlparse(url)`</p>
+<p>`print(p.path.split('/')[6]`</p>
 
 **Explanation**
 <p>To find author's name we have imported urlparse package from urllib.parse. In order to split the tokens into URL we have used urlparse.
@@ -118,9 +118,9 @@ The index 6 refers to the bernie sanders from the link http://www.nytimes.com/20
 <p>from pyspark.sql importing the Sparksession</p>
 
 `spark = SparkSession.builder \`</p>
-`    .master("local[*]") \`</p>
-`    .appName('warmupproject') \`</p>
-`    .getOrCreate()`</p>
+`    <p>.master("local[*]") \`</p>
+`    <p>.appName('warmupproject') \`</p>
+`    <p>.getOrCreate()`</p>
 
 **Explanation:**
 <p>The application name is given as warmupproject and the function getOrCreate() is used for taking the inputs</p>
