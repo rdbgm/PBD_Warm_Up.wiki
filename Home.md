@@ -1,5 +1,8 @@
 # **Principles of Big Data Management**
 ## Computer Science 5540 0001 
+
+***
+
 This project has undergone two methods in-order give a detailed explanation regarding proper and improper data.<p>
 Stey-by-step procedure has been explained in the following documentation.<p>
 # **Method 1:** When the given data is in appropriate condition
@@ -100,7 +103,18 @@ The index 6 refers to the bernie sanders from the link http://www.nytimes.com/20
 **Output:**
 <p>bernie-sanders</p>
 
-
+# Screenshots of Method-1
+***
+![](https://github.com/rdbgm/PBD_Warm_Up/blob/cc72c0a96d2d2065142ccc953f67f2f68edd0e6b/Screenshots_Method-1/Screenshot%20(241).png)
+<p>
+<p>
+![](https://github.com/rdbgm/PBD_Warm_Up/blob/cc72c0a96d2d2065142ccc953f67f2f68edd0e6b/Screenshots_Method-1/Screenshot%20(242).png)
+<p>
+<p>
+![](https://github.com/rdbgm/PBD_Warm_Up/blob/cc72c0a96d2d2065142ccc953f67f2f68edd0e6b/Screenshots_Method-1/Screenshot%20(243).png)
+<p>
+<p>
+![](https://github.com/rdbgm/PBD_Warm_Up/blob/cc72c0a96d2d2065142ccc953f67f2f68edd0e6b/Screenshots_Method-1/Screenshot%20(244).png)
 
 # Method 2: When the given data is not in appropriate condition.
 
@@ -201,4 +215,7 @@ The index 6 refers to the bernie sanders from the link http://www.nytimes.com/20
 <p>Here, Largest string is a combination of 2 or 3 articles. Therefore, it is unable to pick this largest string from the list where it is ending up with ambiguity and giving output as empty list.This is because of improper close and open of double quotations.
 
 **Output:**
+
 <p>`[]`</p>
+
+
