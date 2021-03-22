@@ -14,7 +14,7 @@ The Mets did not score until the ninth inning,........"</p>
 
 
 **Explanation:**
-<p>Importing the regular expressions. Import re. In order to identify strings with double quotations</p>
+<p>Importing the regular expressions(import re). In order to identify strings with double quotations</p>
 <p>
 
 
