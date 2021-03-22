@@ -70,7 +70,7 @@ The Mets did not score until the ninth inning,........"</p>
 `print("Date Posted",match.group(1))`</p>
 
 **Explanation:**
-<p>In order to find on which date the article got published, we used Regular Expressions and match() is for matching the article(which contains the longest quotation) with the date on which day it got published.</p>
+<p>In order to find on which date the article got published, we used regular expressions (\d+/\d+/\d+) and group() is a generator function which is used to retrieve the required date.</p>
 
 **Output:**
 <p>Date Posted 2016/06/30</p>
@@ -80,7 +80,7 @@ The Mets did not score until the ninth inning,........"</p>
 
 **Explanation**
 
-<p>In order to obtain URL we have used Regular Expressions and found the author's name.</p>
+<p>In order to obtain URL we have used regular expression (\w.+-\w+) and found the author's name.</p>
 
 **Output:**
 <p>http://www.nytimes.com/2016/06/30/us/politics/bernie-sanders</p>
