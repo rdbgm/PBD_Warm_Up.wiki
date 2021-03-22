@@ -99,8 +99,7 @@ The index 6 refers to the bernie sanders from the link http://www.nytimes.com/20
 
 
 
-<p>Method 2:</p>
-<p>Data is inappropriate hence we replaced the single quote with double quotes</p>
+# Method 2: When the given data is not in appropriate condition.
 
 `import re`</p>
 
