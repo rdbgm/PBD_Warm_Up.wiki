@@ -9,17 +9,17 @@ Wednesday’s 4-2 loss to the Washington Nationals was cruel for the already-lim
 The Mets did not score until the ninth inning,........"</p>
 <p>We created an object 'Article' and stored the given by data in the object</p>
 
-### Code:
-`import re
-result=re.findall(r"""“(.*?)”""", Article)`
-<p>
-### Explanation: 
+`import re`<p>
+`result=re.findall(r"""“(.*?)”""", Article)`
+
+
+**Explanation:**
 <p>Importing the regular expressions. Import re. In order to identify strings with double quotations</p>
 <p>
 
-### Code:
-dct = {i:len(i) for i in result}
-print(dct)</p>
+
+`dct = {i:len(i) for i in result}`
+`print(dct)`
 ### Explanation: 
 <p>We created dictionaries and we are storing all the strings with double quotations with their respective lengths</p>
 
