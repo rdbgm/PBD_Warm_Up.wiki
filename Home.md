@@ -221,4 +221,19 @@ The index 6 refers to the bernie sanders from the link http://www.nytimes.com/20
 
 <p>`[]`</p>
 
+***
+# Screenshots for Method-2
 
+***
+![](https://github.com/rdbgm/PBD_Warm_Up/blob/e2bda3cca9d39a2f0656a094cb0a0780ebcc0a91/Screenshots_Method-2/Screenshot%20(245).png)
+
+***
+![](https://github.com/rdbgm/PBD_Warm_Up/blob/e2bda3cca9d39a2f0656a094cb0a0780ebcc0a91/Screenshots_Method-2/Screenshot%20(246).png)
+***
+![](https://github.com/rdbgm/PBD_Warm_Up/blob/e2bda3cca9d39a2f0656a094cb0a0780ebcc0a91/Screenshots_Method-2/Screenshot%20(247).png)
+***
+![](https://github.com/rdbgm/PBD_Warm_Up/blob/e2bda3cca9d39a2f0656a094cb0a0780ebcc0a91/Screenshots_Method-2/Screenshot%20(248).png)
+***
+![](https://github.com/rdbgm/PBD_Warm_Up/blob/e2bda3cca9d39a2f0656a094cb0a0780ebcc0a91/Screenshots_Method-2/Screenshot%20(249).png)
+***
+# THANK YOU...!!
