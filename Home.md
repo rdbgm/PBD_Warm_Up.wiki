@@ -116,6 +116,8 @@ The index 6 refers to the bernie sanders from the link http://www.nytimes.com/20
 
 ***
 ![](https://github.com/rdbgm/PBD_Warm_Up/blob/cc72c0a96d2d2065142ccc953f67f2f68edd0e6b/Screenshots_Method-1/Screenshot%20(244).png)
+***
+
 
 
 
@@ -237,3 +239,4 @@ The index 6 refers to the bernie sanders from the link http://www.nytimes.com/20
 ![](https://github.com/rdbgm/PBD_Warm_Up/blob/e2bda3cca9d39a2f0656a094cb0a0780ebcc0a91/Screenshots_Method-2/Screenshot%20(249).png)
 ***
 # THANK YOU...!!
+***
