@@ -1,5 +1,10 @@
-# **Principles of Big Data Management**
-## Computer Science 5540 0001 
+# **Principles of Big Data Management** - Computer Science 5540 0001 
+
+***
+# **Aim:** To retrieve the longest quotation mentioned in any news article, on which day (also, by whom)? A quotation is a string with “ … “.
+<p>
+
+# Dataset: [New York Times Articles](https://www.kaggle.com/nzalake52/new-york-times-articles)
 
 ***
 
